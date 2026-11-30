@@ -12,6 +12,10 @@ Types of changes: Added, Changed, Deprecated, Removed, Fixed, Security
 
 ## [3.14.6] - 2026-11-30
 
+### Added
+
+- Dependabot setup to check for GitHub Actions updates.
+
 ### Fixed
 
 - Use the FindPython3 module instead of the FindPython module.
