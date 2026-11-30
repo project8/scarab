@@ -10,6 +10,21 @@ Types of changes: Added, Changed, Deprecated, Removed, Fixed, Security
 ## [Unreleased]
 
 
+## [3.14.5]
+
+### Fixed
+
+- The default logger threshold (`Scarab_LOGGER_DEFAULT_THRESHOLD`) is now `eWarn` instead of `eTrace`.
+  Loggers are created with this threshold, and it is the only threshold that applies to messages
+  logged during static initialization, before `main_app`'s constructor or a `-v`/`-q` option lowers
+  the global threshold.
+- `logger`'s constructor and the initial global threshold now use the compile-time default rather
+  than a hard-coded `eInfo`, which disagreed with the threshold actually given to the spdlog logger,
+  so `get_threshold()` and `get_global_threshold()` could report a level that was not being applied.
+- The fallback definition of `SCARAB_LOGGER_DEFAULT_THRESHOLD` in `logger.hh`, used when the macro is
+  not supplied by the build, was empty and would not compile.
+
+
 ## [3.14.4] - 2026-09-04
 
 ### Added
