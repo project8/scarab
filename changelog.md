@@ -10,6 +10,13 @@ Types of changes: Added, Changed, Deprecated, Removed, Fixed, Security
 ## [Unreleased]
 
 
+## [3.14.7] - 2026-12-02
+
+### Fixed
+
+- Set the singleton pointer to nullptr in the destroyer destructor.
+
+
 ## [3.14.6] - 2026-12-02
 
 ### Added
