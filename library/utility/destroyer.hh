@@ -40,6 +40,7 @@ namespace scarab
     destroyer< XDoomed >::~destroyer()
     {
         delete f_doomed;
+        f_doomed = nullptr;
     }
 
     template< class XDoomed >
