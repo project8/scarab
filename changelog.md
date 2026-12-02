@@ -10,7 +10,7 @@ Types of changes: Added, Changed, Deprecated, Removed, Fixed, Security
 ## [Unreleased]
 
 
-## [3.14.6] - 2026-11-30
+## [3.14.6] - 2026-12-02
 
 ### Added
 
